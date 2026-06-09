@@ -1,0 +1,1054 @@
+{
+  "tools": [
+    {
+      "name": "Shodan",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v0",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v0",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v0",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v0",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v0",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v0",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v0",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v0",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v0",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v0",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v1",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v1",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v1",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v1",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v1",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v1",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v1",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v1",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v1",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v1",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v2",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v2",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v2",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v2",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v2",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v2",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v2",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v2",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v2",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v2",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v3",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v3",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v3",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v3",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v3",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v3",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v3",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v3",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v3",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v3",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v4",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v4",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v4",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v4",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v4",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v4",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v4",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v4",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v4",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v4",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v5",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v5",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v5",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v5",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v5",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v5",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v5",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v5",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v5",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v5",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v6",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v6",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v6",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v6",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v6",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v6",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v6",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v6",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v6",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v6",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v7",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v7",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v7",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v7",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v7",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v7",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v7",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v7",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v7",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v7",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v8",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v8",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v8",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v8",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v8",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v8",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v8",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v8",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v8",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v8",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v9",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v9",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v9",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v9",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v9",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v9",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v9",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v9",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v9",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v9",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v10",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v10",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v10",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v10",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v10",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v10",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v10",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v10",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v10",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v10",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v11",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v11",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v11",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v11",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v11",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v11",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v11",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v11",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v11",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v11",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v12",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v12",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v12",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v12",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v12",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v12",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v12",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v12",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v12",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v12",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v13",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v13",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v13",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v13",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v13",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v13",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v13",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v13",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v13",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v13",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v14",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v14",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v14",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v14",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v14",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v14",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v14",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v14",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v14",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v14",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v15",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v15",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v15",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v15",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v15",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v15",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v15",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v15",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v15",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v15",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v16",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v16",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v16",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v16",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v16",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v16",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v16",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v16",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v16",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v16",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v17",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v17",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v17",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v17",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v17",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v17",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v17",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v17",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v17",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v17",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v18",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v18",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v18",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v18",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v18",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v18",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v18",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v18",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v18",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v18",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "Shodan v19",
+      "category": "Infrastructure",
+      "description": "Search engine for Internet-connected devices."
+    },
+    {
+      "name": "Hunter.io v19",
+      "category": "Email",
+      "description": "Find email addresses for any company."
+    },
+    {
+      "name": "VirusTotal v19",
+      "category": "Malware",
+      "description": "Analyze suspicious files and domains."
+    },
+    {
+      "name": "Censys v19",
+      "category": "Infrastructure",
+      "description": "Attack surface management and search engine."
+    },
+    {
+      "name": "HaveIBeenPwned v19",
+      "category": "Breaches",
+      "description": "Check if email/phone is in a data breach."
+    },
+    {
+      "name": "Maltego v19",
+      "category": "Link Analysis",
+      "description": "Interactive data mining and link analysis."
+    },
+    {
+      "name": "SpiderFoot v19",
+      "category": "Automation",
+      "description": "OSINT automation tool."
+    },
+    {
+      "name": "theHarvester v19",
+      "category": "Email/Domain",
+      "description": "Gather emails, subdomains, hosts, employee names."
+    },
+    {
+      "name": "OSINT Framework v19",
+      "category": "Directory",
+      "description": "Web-based directory of OSINT tools."
+    },
+    {
+      "name": "Recon-ng v19",
+      "category": "Automation",
+      "description": "Web reconnaissance framework."
+    }
+  ]
+}
