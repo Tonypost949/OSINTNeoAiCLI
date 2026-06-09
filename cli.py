@@ -156,8 +156,13 @@ def learn(args):
 def chat(args=None):
     # Interactive session for the OSINT agent
     import shlex
+    from core.ai_agent import OSINTAgent
     
+    agent = OSINTAgent()
     print("Starting OSINTNeoAiCLI chat session...")
+    if not agent.is_configured():
+        print("[!] GEMINI_API_KEY is not set. AI chat will be unavailable.")
+        
     print("Type 'exit' or 'quit' to end. You can use commands like 'learn <url>'.")
     while True:
         try:
@@ -188,7 +193,10 @@ def chat(args=None):
             elif cmd == "report":
                 report(None)
             else:
-                print("OSINTNeoAi: Analyzing intelligence... (stub)")
+                # Pass plain queries to AI
+                print("OSINTNeoAi: Thinking...")
+                response = agent.generate_response(user_input, investigation_graph)
+                print(f"\n{response}\n")
         except (KeyboardInterrupt, EOFError):
             break
         except Exception as e:

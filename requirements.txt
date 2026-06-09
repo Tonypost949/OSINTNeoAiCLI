@@ -4,3 +4,4 @@ pydantic
 requests
 shodan
 beautifulsoup4
+google-genai
