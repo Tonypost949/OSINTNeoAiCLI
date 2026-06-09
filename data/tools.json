@@ -1049,6 +1049,629 @@
       "name": "Recon-ng v19",
       "category": "Automation",
       "description": "Web reconnaissance framework."
+    },
+    {
+      "name": "TestTool",
+      "category": "Network",
+      "description": "A test tool for network analysis"
+    },
+    {
+      "name": "IntelligenceX",
+      "category": "tools",
+      "description": "Search engine for leaked datasets, dark web, Tor, I2P. Indexes historical data others delete.",
+      "url": "https://intelx.io"
+    },
+    {
+      "name": "Lampyre",
+      "category": "tools",
+      "description": "Paid OSINT analysis platform with automated data collection and graph visualization. Strong for financial and corporate chains.",
+      "url": "https://lampyre.io"
+    },
+    {
+      "name": "Hunchly",
+      "category": "tools",
+      "description": "Browser extension that automatically captures and indexes every web page you visit during an investigation.",
+      "url": "https://hunch.ly"
+    },
+    {
+      "name": "GreyNoise",
+      "category": "tools",
+      "description": "Identifies internet background noise vs. targeted scanning. Useful for distinguishing real threat actors from scanners.",
+      "url": "https://greynoise.io"
+    },
+    {
+      "name": "Sn0int",
+      "category": "tools",
+      "description": "Semi-automatic OSINT framework and package manager. Aggregates data from many APIs in structured form.",
+      "url": "https://github.com/kpcyrd/sn0int"
+    },
+    {
+      "name": "Sherlock",
+      "category": "social",
+      "description": "Hunt down social media accounts by username across 400+ platforms simultaneously. Run via Python/Termux.",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "name": "Social Analyzer",
+      "category": "social",
+      "description": "API and CLI for finding, analyzing, and detecting social media profiles for a given username.",
+      "url": "https://github.com/qeeqbox/social-analyzer"
+    },
+    {
+      "name": "Twint",
+      "category": "social",
+      "description": "Advanced Twitter scraping tool. No API key required. Pull tweets, followers, following, all mentions.",
+      "url": "https://github.com/twintproject/twint"
+    },
+    {
+      "name": "Sowdust FB Graph",
+      "category": "social",
+      "description": "Facebook graph search tool for public posts, check-ins, photos by location, people tagged in photos.",
+      "url": "https://sowdust.github.io/fb-search"
+    },
+    {
+      "name": "Social Bearing",
+      "category": "social",
+      "description": "Twitter analytics and search tool. Find tweets, users, and sentiment without requiring login.",
+      "url": "https://socialbearing.com"
+    },
+    {
+      "name": "YouTube Data Viewer",
+      "category": "social",
+      "description": "Bellingcat tool to extract metadata from YouTube videos including exact upload time and thumbnails.",
+      "url": "https://citizenevidence.amnestyusa.org"
+    },
+    {
+      "name": "Osintgram",
+      "category": "social",
+      "description": "OSINT tool for Instagram \u2014 collect followers, following, photos, tagged locations, captions.",
+      "url": "https://github.com/Datalux/Osintgram"
+    },
+    {
+      "name": "Reddit Investigator",
+      "category": "social",
+      "description": "Analyze any Reddit user profile \u2014 activity timeline, subreddit breakdown, karma trends.",
+      "url": "https://www.redditinvestigator.com"
+    },
+    {
+      "name": "Reveddit",
+      "category": "social",
+      "description": "View removed Reddit content for any user or subreddit. Crucial for capturing deleted statements.",
+      "url": "https://www.reveddit.com"
+    },
+    {
+      "name": "Export Comments",
+      "category": "social",
+      "description": "Export YouTube, Reddit, Twitch comment sections to CSV/JSON for offline analysis.",
+      "url": "https://exportcomments.com"
+    },
+    {
+      "name": "LinkedIn Sales Navigator",
+      "category": "social",
+      "description": "Deep LinkedIn search with filters for company, title, geography. Best for corporate org chart reconstruction.",
+      "url": "https://business.linkedin.com/sales-solutions"
+    },
+    {
+      "name": "PACER",
+      "category": "records",
+      "description": "Federal court records system. Pull dockets, complaints, orders for all federal district, bankruptcy, and appellate courts.",
+      "url": "https://pacer.uscourts.gov"
+    },
+    {
+      "name": "CourtListener",
+      "category": "records",
+      "description": "Free law search engine with millions of court opinions. Also exposes PACER data via RECAP extension.",
+      "url": "https://courtlistener.com"
+    },
+    {
+      "name": "RECAP / PACER",
+      "category": "records",
+      "description": "Browser extension that shares PACER documents to a free public archive. Every download you make becomes free for others.",
+      "url": "https://free.law/recap"
+    },
+    {
+      "name": "Judyrecords",
+      "category": "records",
+      "description": "Search hundreds of millions of court records across US states instantly. Free and requires no account.",
+      "url": "https://judyrecords.com"
+    },
+    {
+      "name": "OpenCorporates",
+      "category": "records",
+      "description": "World\\'s largest open database of companies. Search by officer name, address, or company \u2014 covers CA entities.",
+      "url": "https://opencorporates.com"
+    },
+    {
+      "name": "CA SOS Business Search",
+      "category": "records",
+      "description": "California Secretary of State entity search. Find registered agents, officers, formation dates for CA entities.",
+      "url": "https://bizfileonline.sos.ca.gov"
+    },
+    {
+      "name": "SEC EDGAR",
+      "category": "records",
+      "description": "SEC filing database. Search 10-K, 10-Q, S-1, DEF 14A for any public company. Full-text search available.",
+      "url": "https://efts.sec.gov/LATEST/search-index?q="
+    },
+    {
+      "name": "ProPublica Nonprofit Explorer",
+      "category": "records",
+      "description": "Search IRS Form 990 data for every US nonprofit. Revenue, executives, compensation, and board members.",
+      "url": "https://projects.propublica.org/nonprofits"
+    },
+    {
+      "name": "IRS Tax Exempt Search",
+      "category": "records",
+      "description": "Official IRS search for tax-exempt organizations. Verify status, get EIN, find filings.",
+      "url": "https://apps.irs.gov/app/eos"
+    },
+    {
+      "name": "CalAccess",
+      "category": "records",
+      "description": "California campaign finance and lobbying activity database. Track who funds political activity.",
+      "url": "https://cal-access.sos.ca.gov"
+    },
+    {
+      "name": "USASpending.gov",
+      "category": "records",
+      "description": "Federal contracts and grants database. Search by recipient, agency, or CFDA program. Follow the money.",
+      "url": "https://usaspending.gov"
+    },
+    {
+      "name": "GovSpend",
+      "category": "records",
+      "description": "Government spending intelligence tool for state and local contracts. Search vendor names and amounts.",
+      "url": "https://govspend.com"
+    },
+    {
+      "name": "MuckRock",
+      "category": "records",
+      "description": "FOIA request platform. Submit, track, and search public records requests. Browse 900k+ released documents.",
+      "url": "https://muckrock.com"
+    },
+    {
+      "name": "FOIA.gov",
+      "category": "records",
+      "description": "Official US government FOIA portal. Submit and track requests to federal agencies.",
+      "url": "https://foia.gov"
+    },
+    {
+      "name": "EPA ECHO",
+      "category": "records",
+      "description": "EPA Enforcement and Compliance History Online. Search facilities, violations, inspections, penalties by address.",
+      "url": "https://echo.epa.gov"
+    },
+    {
+      "name": "CalEnviroScreen",
+      "category": "records",
+      "description": "California environmental justice mapping tool. Identify pollution burden and vulnerable communities by census tract.",
+      "url": "https://oehha.ca.gov/calenviroscreen"
+    },
+    {
+      "name": "Medi-Cal Provider Directory",
+      "category": "records",
+      "description": "Search enrolled Medi-Cal providers, billing numbers, and enrollment status for California Medicaid fraud investigation.",
+      "url": "https://files.medi-cal.ca.gov/pubsdoco/provdir.aspx"
+    },
+    {
+      "name": "CA DHCS Data",
+      "category": "records",
+      "description": "California Department of Health Care Services data portal. Provider enrollment, contract, and claims data.",
+      "url": "https://data.chhs.ca.gov"
+    },
+    {
+      "name": "EmailRep.io",
+      "category": "emails",
+      "description": "Query email reputation, check for suspicious activity, linked profiles, and breach history.",
+      "url": "https://emailrep.io"
+    },
+    {
+      "name": "Have I Been Pwned",
+      "category": "emails",
+      "description": "Check if an email or phone appears in known data breaches. Troy Hunt\\'s definitive breach database.",
+      "url": "https://haveibeenpwned.com"
+    },
+    {
+      "name": "Phonebook.cz",
+      "category": "emails",
+      "description": "Large intelligence database of email addresses, domains, and URLs from multiple OSINT sources.",
+      "url": "https://phonebook.cz"
+    },
+    {
+      "name": "MXToolbox",
+      "category": "emails",
+      "description": "Email header analysis, blacklist checking, DNS lookup, and SMTP diagnostics. Trace email origins.",
+      "url": "https://mxtoolbox.com"
+    },
+    {
+      "name": "h8mail",
+      "category": "emails",
+      "description": "Email OSINT and breach hunting tool. Query multiple breach databases from CLI. Runs in Termux.",
+      "url": "https://github.com/khast3x/h8mail"
+    },
+    {
+      "name": "Snov.io",
+      "category": "emails",
+      "description": "Find and verify email addresses by name and company. Export lists for outreach campaigns.",
+      "url": "https://snov.io"
+    },
+    {
+      "name": "VoilaNorbert",
+      "category": "emails",
+      "description": "Find business email addresses by name and company domain. High accuracy verification.",
+      "url": "https://voilanorbert.com"
+    },
+    {
+      "name": "Epieos",
+      "category": "emails",
+      "description": "Reverse email lookup \u2014 find accounts linked to an email via Google and social platforms.",
+      "url": "https://epieos.com"
+    },
+    {
+      "name": "Holehe",
+      "category": "emails",
+      "description": "CLI tool that checks if an email is linked to accounts on 120+ platforms without triggering alerts.",
+      "url": "https://github.com/megadose/holehe"
+    },
+    {
+      "name": "TinEye",
+      "category": "images",
+      "description": "Reverse image search with date-based filtering. Find where and when an image first appeared online.",
+      "url": "https://tineye.com"
+    },
+    {
+      "name": "Google Reverse Image Search",
+      "category": "images",
+      "description": "Google\\'s reverse image search. Drag \\u0026 drop or paste URL. Essential starting point for image verification.",
+      "url": "https://images.google.com"
+    },
+    {
+      "name": "Yandex Images",
+      "category": "images",
+      "description": "Russian search engine reverse image search \u2014 often finds more results than Google for faces and Eastern sources.",
+      "url": "https://yandex.com/images"
+    },
+    {
+      "name": "FotoForensics",
+      "category": "images",
+      "description": "Analyzes images for metadata, error level analysis (ELA) to detect manipulation and splicing.",
+      "url": "https://fotoforensics.com"
+    },
+    {
+      "name": "InVID / WeVerify",
+      "category": "images",
+      "description": "Browser extension for video and image verification. Keyframe extraction, reverse search, metadata.",
+      "url": "https://weverify.eu/tools/we-verify-plugin"
+    },
+    {
+      "name": "ExifTool",
+      "category": "images",
+      "description": "Read/write metadata (EXIF, IPTC, XMP) from photos, video, audio. GPS coordinates, device info, timestamps.",
+      "url": "https://exiftool.org"
+    },
+    {
+      "name": "EXIF.tools",
+      "category": "images",
+      "description": "Web-based EXIF viewer. Upload or paste URL to extract all metadata without installing software.",
+      "url": "https://exif.tools"
+    },
+    {
+      "name": "GeoSpy",
+      "category": "images",
+      "description": "AI-powered image geolocation. Upload a photo to predict where it was taken based on visual cues.",
+      "url": "https://geospy.ai"
+    },
+    {
+      "name": "Pic2Map",
+      "category": "images",
+      "description": "Extract and display GPS coordinates from photo EXIF data on an interactive map.",
+      "url": "https://www.pic2map.com"
+    },
+    {
+      "name": "Bing Visual Search",
+      "category": "images",
+      "description": "Microsoft reverse image search. Often returns different results than Google, useful for cross-checking.",
+      "url": "https://www.bing.com/visualsearch"
+    },
+    {
+      "name": "Google Earth Pro",
+      "category": "location",
+      "description": "Satellite and aerial imagery with historical view slider. Essential for site documentation and change detection.",
+      "url": "https://google.com/earth"
+    },
+    {
+      "name": "Sentinel Hub EO Browser",
+      "category": "location",
+      "description": "ESA satellite imagery browser. Free access to Sentinel-2, Landsat, and more. Great for environmental monitoring.",
+      "url": "https://browser.dataspace.copernicus.eu"
+    },
+    {
+      "name": "SunCalc",
+      "category": "location",
+      "description": "Calculate sun position, shadow direction, and daylight for any date/location. Verify when a photo was taken.",
+      "url": "https://suncalc.org"
+    },
+    {
+      "name": "Wigle.net",
+      "category": "location",
+      "description": "Wi-Fi and cellular network mapping. Find networks at a specific location \u2014 useful for device tracking.",
+      "url": "https://wigle.net"
+    },
+    {
+      "name": "Overpass Turbo",
+      "category": "location",
+      "description": "OpenStreetMap data mining. Query any geographic features \u2014 buildings, roads, businesses \u2014 via API.",
+      "url": "https://overpass-turbo.eu"
+    },
+    {
+      "name": "Mapillary",
+      "category": "location",
+      "description": "Street-level imagery from around the world contributed by users. Alternative to Google Street View with history.",
+      "url": "https://www.mapillary.com"
+    },
+    {
+      "name": "FlightRadar24",
+      "category": "location",
+      "description": "Live and historical aircraft tracking. Identify flights, routes, and aircraft near specific locations.",
+      "url": "https://flightradar24.com"
+    },
+    {
+      "name": "MarineTraffic",
+      "category": "location",
+      "description": "Real-time vessel tracking via AIS. Ship routes, port activity, vessel ownership records.",
+      "url": "https://marinetraffic.com"
+    },
+    {
+      "name": "OpenCelliD",
+      "category": "location",
+      "description": "World\\'s largest open database of cell towers. Geolocate a device based on cell IDs.",
+      "url": "https://opencellid.org"
+    },
+    {
+      "name": "CalEPA Site Cleanup",
+      "category": "location",
+      "description": "California EPA EnviroStar site cleanup and investigation database. Search contamination sites by address.",
+      "url": "https://calepa.ca.gov/sitecleanup"
+    },
+    {
+      "name": "Pipl",
+      "category": "findpeople",
+      "description": "Deep web people search. Aggregates identity data from hundreds of sources. Trusted by investigators.",
+      "url": "https://pipl.com"
+    },
+    {
+      "name": "Spokeo",
+      "category": "findpeople",
+      "description": "People search aggregating public records, social profiles, contact info, and relatives.",
+      "url": "https://spokeo.com"
+    },
+    {
+      "name": "BeenVerified",
+      "category": "findpeople",
+      "description": "Background check service with addresses, phone, relatives, social, criminal, and property records.",
+      "url": "https://beenverified.com"
+    },
+    {
+      "name": "TruthFinder",
+      "category": "findpeople",
+      "description": "Dark web scan + background check. Phone, address, relatives, social media. Good for locating subjects.",
+      "url": "https://truthfinder.com"
+    },
+    {
+      "name": "FastPeopleSearch",
+      "category": "findpeople",
+      "description": "Free people search with address, phone, relatives, and associates. No account required.",
+      "url": "https://fastpeoplesearch.com"
+    },
+    {
+      "name": "WhitePages",
+      "category": "findpeople",
+      "description": "Classic people directory. Phone, address, and background. Reverse phone lookup available.",
+      "url": "https://whitepages.com"
+    },
+    {
+      "name": "Radaris",
+      "category": "findpeople",
+      "description": "People aggregator with professional profiles, property records, and social data.",
+      "url": "https://radaris.com"
+    },
+    {
+      "name": "PeekYou",
+      "category": "findpeople",
+      "description": "People search indexing social profiles, web mentions, and usernames. Good for finding digital footprint.",
+      "url": "https://peekyou.com"
+    },
+    {
+      "name": "Social Catfish",
+      "category": "findpeople",
+      "description": "Reverse image and identity search. Find people behind online profiles. Catfish/fraud detection.",
+      "url": "https://socialcatfish.com"
+    },
+    {
+      "name": "VoterRecords.com",
+      "category": "findpeople",
+      "description": "Search public voter registration data by name, address, or party. Available in many US states.",
+      "url": "https://voterrecords.com"
+    },
+    {
+      "name": "CLEAR (Thomson Reuters)",
+      "category": "findpeople",
+      "description": "Professional-grade identity verification used by law enforcement. Aggregates thousands of data sources.",
+      "url": "https://www.thomsonreuters.com/en/products-services/risk/clear.html"
+    },
+    {
+      "name": "That\\\\'s Them",
+      "category": "findpeople",
+      "description": "Free reverse phone, address, and email lookup with relatives and associates.",
+      "url": "https://thatsthem.com"
+    },
+    {
+      "name": "Google Hacking Database (GHDB)",
+      "category": "dorking",
+      "description": "Exploit-DB\\'s repository of Google dorks for finding sensitive files, login pages, and exposed data.",
+      "url": "https://www.exploit-db.com/google-hacking-database"
+    },
+    {
+      "name": "DorkSearch.com",
+      "category": "dorking",
+      "description": "Pre-built Google dork templates. Browse by category or build custom dorks interactively.",
+      "url": "https://dorksearch.com"
+    },
+    {
+      "name": "Google Advanced Search",
+      "category": "dorking",
+      "description": "Official Google advanced search with field-specific operators. site:, filetype:, inurl:, intitle:",
+      "url": "https://google.com/advanced_search"
+    },
+    {
+      "name": "Bing Advanced Search",
+      "category": "dorking",
+      "description": "Bing operators for targeted searches. Sometimes indexes content Google misses.",
+      "url": "https://www.bing.com/search?q=site%3A+filetype%3A"
+    },
+    {
+      "name": "GitHub Code Search",
+      "category": "dorking",
+      "description": "Search all public GitHub repositories for strings, filenames, or code patterns. Find leaked credentials.",
+      "url": "https://github.com/search?type=code"
+    },
+    {
+      "name": "Gitrob",
+      "category": "dorking",
+      "description": "Find potentially sensitive files pushed to public GitHub repos by scanning organization members.",
+      "url": "https://github.com/michenriksen/gitrob"
+    },
+    {
+      "name": "Pastebin Search",
+      "category": "dorking",
+      "description": "Search Pastebin and related paste sites for sensitive data, credentials, and leaked content.",
+      "url": "https://psbdmp.ws"
+    },
+    {
+      "name": "Wayback Machine",
+      "category": "dorking",
+      "description": "Internet Archive\\'s web page history. Retrieve deleted pages, old versions, and cached content.",
+      "url": "https://web.archive.org"
+    },
+    {
+      "name": "CachedView",
+      "category": "dorking",
+      "description": "Access Google, Bing, and Wayback cached versions of any page simultaneously.",
+      "url": "https://cachedview.nl"
+    },
+    {
+      "name": "Pushshift Reddit",
+      "category": "community",
+      "description": "Comprehensive Reddit data archive. Search deleted posts and comments by subreddit, user, or keyword.",
+      "url": "https://pushshift.io"
+    },
+    {
+      "name": "4plebs",
+      "category": "community",
+      "description": "Archive of select 4chan boards (/pol/, /adv/, /tg/, etc). Search deleted posts and threads.",
+      "url": "https://4plebs.org"
+    },
+    {
+      "name": "BoardReader",
+      "category": "community",
+      "description": "Forum and message board search engine. Covers thousands of community boards and niche forums.",
+      "url": "https://boardreader.com"
+    },
+    {
+      "name": "Telegram OSINT",
+      "category": "community",
+      "description": "Search public Telegram channels and groups by keyword. Find community discussions without joining.",
+      "url": "https://tgstat.com"
+    },
+    {
+      "name": "Discord History Tracker",
+      "category": "community",
+      "description": "Locally save and search your Discord message history for reference during investigations.",
+      "url": "https://dht.chylex.com"
+    },
+    {
+      "name": "Nextdoor OSINT",
+      "category": "community",
+      "description": "Public neighborhood posts visible before login. Search by address to find local community intelligence.",
+      "url": "https://nextdoor.com"
+    },
+    {
+      "name": "Citizen App",
+      "category": "community",
+      "description": "Safety incident reporting app. Browse real-time incident alerts by location \u2014 documented with description and video.",
+      "url": "https://citizen.com"
+    },
+    {
+      "name": "Glassdoor",
+      "category": "community",
+      "description": "Employee reviews and salaries. Uncover internal culture at target organizations. Anonymous whistleblower posts.',desc:'Employee reviews, salaries, and anonymous insider accounts for organizations under investigation.",
+      "url": "https://glassdoor.com"
+    },
+    {
+      "name": "Bellingcat",
+      "category": "resources",
+      "description": "Open-source investigative journalism outlet. Guides on geolocation, social media OSINT, and verification.",
+      "url": "https://bellingcat.com"
+    },
+    {
+      "name": "OSINT Curious",
+      "category": "resources",
+      "description": "OSINT training resources, blog, and webcasts. Community of practitioners sharing techniques.",
+      "url": "https://osintcurio.us"
+    },
+    {
+      "name": "IntelTechniques (Michael Bazzell)",
+      "category": "resources",
+      "description": "Comprehensive OSINT search tools and podcast by former FBI agent. Custom search tools updated regularly.",
+      "url": "https://inteltechniques.com"
+    },
+    {
+      "name": "OSINT Combine",
+      "category": "resources",
+      "description": "Collection of OSINT tools, resources, and guides. Regular updates on new tools and techniques.",
+      "url": "https://osintcombine.com"
+    },
+    {
+      "name": "Bellingcat Online Investigation Toolkit",
+      "category": "resources",
+      "description": "Curated spreadsheet of 100+ OSINT tools organized by category. The field standard reference sheet.",
+      "url": "https://docs.google.com/spreadsheets/d/18rtqh8EG2q1xBo2cLNyhIDuK9jrPGwYr9DI2UncoqJQ"
+    },
+    {
+      "name": "IRE (Investigative Reporters \\u0026 Editors)",
+      "category": "resources",
+      "description": "Training, tipsheets, and data journalism resources for investigative reporting.",
+      "url": "https://ire.org"
+    },
+    {
+      "name": "National Whistleblower Center",
+      "category": "resources",
+      "description": "Legal resources, attorney referrals, and advocacy for whistleblowers.",
+      "url": "https://whistleblowers.org"
+    },
+    {
+      "name": "False Claims Act Resources (TAF)",
+      "category": "resources",
+      "description": "Taxpayers Against Fraud \u2014 qui tam case database, attorney directory, FCA news.",
+      "url": "https://taf.org"
+    },
+    {
+      "name": "ProPublica Data Store",
+      "category": "resources",
+      "description": "Datasets released by ProPublica. Nonprofit 990s, Medicare data, political donations, government contracts.",
+      "url": "https://www.propublica.org/datastore"
+    },
+    {
+      "name": "DataCommons",
+      "category": "resources",
+      "description": "Google\\'s open data aggregator. Query and visualize census, health, economic, and environmental data.",
+      "url": "https://datacommons.org"
+    },
+    {
+      "name": "GIJN",
+      "category": "resources",
+      "description": "Global Investigative Journalism Network. Resource guide, tools list, and global journalist network.",
+      "url": "https://gijn.org"
     }
   ]
 }
