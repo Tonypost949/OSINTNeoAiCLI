@@ -1,10 +1,15 @@
 import argparse
 import sys
+import threading
 from core.entities import Domain, Email, Person, IPAddress, SocialProfile
 from core.transforms import AVAILABLE_TRANSFORMS
+from core.graph_db import GraphDB
+from core.trx_executor import LocalTRXExecutor
 
 # Simulated in-memory database of found entities
 investigation_graph = []
+db = GraphDB()
+trx = LocalTRXExecutor()
 
 def investigate(args):
     print(f"[*] Starting investigation on {args.type}: {args.value}")
@@ -152,6 +157,38 @@ def learn(args):
         
     print(f"[+] Successfully ingested knowledge from {source}")
     print(f"[+] Saved to {filepath}")
+    
+    # --- AUTOMATIC OSINT EXTRACTION ---
+    import re
+    print(f"[*] Extracting OSINT entities from {source}...")
+    
+    # Extract IPs
+    ips = set(re.findall(r'\b(?:\d{1,3}\.){3}\d{1,3}\b', content))
+    # Extract Emails
+    emails = set(re.findall(r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}', content))
+    # Extract Domains (simple approximation)
+    domains = set(re.findall(r'\b(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}\b', content))
+    
+    if ips or emails or domains:
+        source_id = db.add_entity("maltego.URL", source)
+        
+        for ip in ips:
+            target_id = db.add_entity("maltego.IPv4Address", ip)
+            db.add_relation(source_id, target_id, "Found IP")
+            
+        for email in emails:
+            target_id = db.add_entity("maltego.EmailAddress", email)
+            db.add_relation(source_id, target_id, "Found Email")
+            
+        for domain in domains:
+            if "@" not in domain and not any(char.isdigit() for char in domain.split('.')[-1]):
+                target_id = db.add_entity("maltego.Domain", domain)
+                db.add_relation(source_id, target_id, "Found Domain")
+                
+        print(f"[+] Extracted {len(ips)} IPs, {len(emails)} Emails, and {len(domains)} Domains!")
+        print(f"[*] Entities have been automatically added to the GraphDB!")
+    else:
+        print("[-] No valid OSINT entities found in the text.")
 
 def chat(args=None):
     # Interactive session for the OSINT agent
@@ -160,43 +197,124 @@ def chat(args=None):
     
     agent = OSINTAgent()
     print("Starting OSINTNeoAiCLI chat session...")
-    if not agent.is_configured():
-        print("[!] GEMINI_API_KEY is not set. AI chat will be unavailable.")
-        
-    print("Type 'exit' or 'quit' to end. You can use commands like 'learn <url>'.")
+    print("Type 'exit' or 'quit' to end. Commands:")
+    print("  learn <url>          : Scrape a URL for entities.")
+    print("  transform <name> <v> : Execute a real Maltego transform on a value.")
+    print("  transforms list      : List available Maltego transforms.")
+    print("  del <id>             : Delete a specific node.")
     while True:
         try:
             user_input = input("OSINT> ").strip()
             if not user_input:
-                continue
-                
+                user_input = "[USER HIT ENTER]"
+            
             if user_input.lower() in ['exit', 'quit']:
                 break
-                
-            parts = shlex.split(user_input)
-            cmd = parts[0].lower()
             
-            if cmd == "learn" and len(parts) > 1:
+            cmd = user_input.lower()
+            if cmd.startswith('del '):
+                entity_id = cmd.split(' ', 1)[1].strip()
+                if db.delete_entity(entity_id):
+                    print(f"[*] Deleted entity {entity_id}")
+                else:
+                    print(f"[-] Entity {entity_id} not found.")
+                    
+            elif cmd == 'transforms list':
+                transforms = trx.list_transforms()
+                print("[*] Available Maltego Transforms:")
+                for t in transforms:
+                    print(f"  - {t}")
+                    
+            elif cmd.startswith('transform '):
+                # Use original user_input to preserve casing for the class name
+                parts = user_input.split(' ', 2)
+                if len(parts) < 3:
+                    print("[-] Usage: transform <TransformName> <TargetValue>")
+                    continue
+                
+                transform_name = parts[1]
+                target_value = parts[2]
+                
+                print(f"[*] Executing {transform_name} on {target_value}...")
+                results, error = trx.execute_transform(transform_name, target_value)
+                
+                if error:
+                    print(f"[-] {error}")
+                elif results:
+                    print(f"[+] Transform returned {len(results)} entities:")
+                    source_id = db.add_entity("maltego.Phrase", target_value)
+                    for res in results:
+                        print(f"  -> [{res['type']}] {res['value']}")
+                        target_id = db.add_entity(res['type'], res['value'])
+                        db.add_relation(source_id, target_id, transform_name)
+                    print(f"[*] Updated GraphDB with new entities.")
+                else:
+                    print("[-] No entities found.")
+                    
+            elif cmd.startswith("learn "):
+                parts = shlex.split(user_input)
                 class DummyArgs:
                     source = parts[1]
                 learn(DummyArgs())
-            elif cmd == "investigate" and len(parts) > 2:
+            elif cmd.startswith("investigate "):
+                parts = shlex.split(user_input)
                 class DummyArgs:
                     type = parts[1]
                     value = parts[2]
                 investigate(DummyArgs())
-            elif cmd == "transform" and len(parts) > 2:
-                class DummyArgs:
-                    transform = parts[1]
-                    target = parts[2]
-                run_transform(DummyArgs())
             elif cmd == "report":
                 report(None)
             else:
-                # Pass plain queries to AI
                 print("OSINTNeoAi: Thinking...")
-                response = agent.generate_response(user_input, investigation_graph)
-                print(f"\n{response}\n")
+                # We need to pass the list of transforms to the AI so it knows what it can execute
+                available_transforms = trx.list_transforms()
+                trx_str = ", ".join(available_transforms)
+                enhanced_input = f"{user_input}\n[Available Transforms: {trx_str}]"
+                
+                response = agent.generate_response(enhanced_input, investigation_graph)
+                
+                # Check for agentic execution blocks
+                import re
+                execute_match = re.search(r'<EXECUTE>(.*?)</EXECUTE>', response)
+                
+                if execute_match:
+                    cmd_str = execute_match.group(1).strip()
+                    print(f"[*] AI decided to execute tool: {cmd_str}")
+                    
+                    parts = cmd_str.split(' ', 1)
+                    if len(parts) == 2:
+                        transform_name = parts[0]
+                        target_value = parts[1]
+                        
+                        results, error = trx.execute_transform(transform_name, target_value)
+                        
+                        if error:
+                            print(f"[-] Tool failed: {error}")
+                            print("OSINTNeoAi: Summarizing error...")
+                            final_resp = agent.send_system_message(f"Tool {transform_name} failed: {error}")
+                            print(f"\n{final_resp}\n")
+                        elif results:
+                            source_id = db.add_entity("maltego.Phrase", target_value)
+                            for res in results:
+                                target_id = db.add_entity(res['type'], res['value'])
+                                db.add_relation(source_id, target_id, transform_name)
+                            print(f"[+] Tool extracted {len(results)} entities into GraphDB.")
+                            print("OSINTNeoAi: Analyzing results...")
+                            
+                            # Feed results back to AI for summary
+                            res_str = "\n".join([f"- {r['type']}: {r['value']}" for r in results])
+                            final_resp = agent.send_system_message(f"Tool {transform_name} succeeded. Entities found:\n{res_str}")
+                            print(f"\n{final_resp}\n")
+                        else:
+                            print(f"[-] Tool returned no results.")
+                            final_resp = agent.send_system_message(f"Tool {transform_name} returned no results.")
+                            print(f"\n{final_resp}\n")
+                    else:
+                        print("[-] AI provided malformed tool execution syntax.")
+                        print(f"\n{response}\n")
+                else:
+                    # Normal response
+                    print(f"\n{response}\n")
         except (KeyboardInterrupt, EOFError):
             break
         except Exception as e:

@@ -4,7 +4,17 @@ from typing import List
 from core.entities import Entity, Domain, Email
 from core.transforms import AVAILABLE_TRANSFORMS
 
+from fastapi.middleware.cors import CORSMiddleware
+
 app = FastAPI(title="OSINTNeoAiCLI API")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # For dev purposes
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # Simulated in-memory database of found entities
 GLOBAL_GRAPH: List[Entity] = []
