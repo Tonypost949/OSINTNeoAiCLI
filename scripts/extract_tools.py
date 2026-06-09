@@ -3,7 +3,7 @@ import re
 import os
 
 INPUT_FILE = r"C:\Users\HP\.gemini\antigravity-ide\brain\7dbea26c-7959-4e67-8980-c7ab724b896d\.system_generated\steps\95\content.md"
-OUTPUT_FILE = r"C:\Users\HP\.gemini\antigravity-ide\scratch\antigravity-cli\data\tools.json"
+OUTPUT_FILE = r"C:\Users\HP\.gemini\antigravity-ide\scratch\OSINTNeoAiCLI\data\tools.json"
 
 def main():
     if not os.path.exists(INPUT_FILE):

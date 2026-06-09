@@ -58,20 +58,21 @@ def report(args):
             print(f"  - {e}")
     print("----------------------------\n")
 
-def chat(args):
-    print("Starting Antigravity AI OSINT chat session...")
-    print("Type 'exit' to quit.")
+def chat():
+    # Interactive mock session for the OSINT agent
+    print("Starting OSINTNeoAiCLI chat session...")
+    print("Type 'exit' or 'quit' to end.")
     while True:
         try:
             user_input = input("OSINT> ")
             if user_input.lower() in ['exit', 'quit']:
                 break
-            print("Antigravity: Analyzing intelligence... (stub)")
-        except (KeyboardInterrupt, EOFError):
+            print("OSINTNeoAi: Analyzing intelligence... (stub)")
+        except KeyboardInterrupt:
             break
 
 def main():
-    parser = argparse.ArgumentParser(description="Antigravity OSINT CLI")
+    parser = argparse.ArgumentParser(description="OSINTNeoAi CLI")
     subparsers = parser.add_subparsers(dest="command", help="Available commands")
 
     # investigate command

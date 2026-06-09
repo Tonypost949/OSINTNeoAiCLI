@@ -4,7 +4,7 @@ from typing import List
 from core.entities import Entity, Domain, Email
 from core.transforms import AVAILABLE_TRANSFORMS
 
-app = FastAPI(title="Antigravity OSINT API")
+app = FastAPI(title="OSINTNeoAiCLI API")
 
 # Simulated in-memory database of found entities
 GLOBAL_GRAPH: List[Entity] = []
